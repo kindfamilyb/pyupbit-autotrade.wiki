@@ -7,6 +7,7 @@ chmod u+x stop.sh
 chmod u+x show_log.sh
 ```
 
+```
 프로그램 시작
 start.sh
 
@@ -18,7 +19,7 @@ show_log.sh
 
 로그파일 위치
 ~/.pm2/logs 
-
+```
 
 pm2 관련 내용들
 ```
