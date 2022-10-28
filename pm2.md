@@ -16,6 +16,9 @@ stop.sh
 로그 조회
 show_log.sh
 
+로그파일 위치
+~/.pm2/logs 
+
 
 pm2 관련 내용들
 ```
