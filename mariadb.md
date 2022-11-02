@@ -13,3 +13,6 @@
 
 `# mariadb 서버 실행 확인`  
 `$ brew services list`  
+
+재부팅 후 루트 비밀번호 설정  
+https://stopleaf.tistory.com/15  
